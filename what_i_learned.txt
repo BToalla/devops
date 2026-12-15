@@ -1,3 +1,4 @@
+Badr
 What I learned about Git
 
 Wat ik de afgelopen 3 workshops heb geleerd:
@@ -10,6 +11,8 @@ Wat ik de afgelopen 3 workshops heb geleerd:
 - Dat er een merge conflict kan ontstaan als twee mensen hetzelfde stuk van een bestand aanpassen, en dat je dat handmatig moet oplossen.
 - Samenwerken in een repository als collaborator.
 
+
+Ege
 Wat ik nog graag zou willen weten:
 - Hoe je het beste omgaat met grotere merge conflicts.
 - Het verschil tussen merge en rebase, en wanneer je welke gebruikt.
@@ -17,3 +20,10 @@ Wat ik nog graag zou willen weten:
 - Hoe je een fout commit ongedaan maakt (git revert en git reset).
 - Wat git stash doet en wanneer het handig is.
 - Hoe je een .gitignore goed gebruikt.
+
+Tijdens de afgelopen drie workshops heb ik geleerd hoe Git werkt en hoe je het kunt gebruiken om versies van je code bij te houden. Ik heb geleerd hoe ik een repository aanmaak, bestanden toevoeg, commits maak en mijn wijzigingen push naar GitHub.
+
+Ook heb ik geleerd hoe ik branches kan aanmaken en hoe ik deze kan gebruiken om aan verschillende onderdelen van een project te werken zonder de hoofdbranch te veranderen. Daarnaast heb ik geleerd hoe ik wijzigingen kan ophalen met git pull en hoe ik branches kan samenvoegen met git merge.
+
+Wat ik nog graag zou willen leren, is hoe ik ingewikkelde merge conflicts kan oplossen en hoe ik fouten in eerdere commits ongedaan kan maken. Ook wil ik meer ervaring opdoen met het samenwerken in grotere projecten waarbij meerdere mensen tegelijkertijd aan dezelfde code werken.
+
