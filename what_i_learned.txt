@@ -1,0 +1,19 @@
+What I learned about Git
+
+Wat ik de afgelopen 3 workshops heb geleerd:
+- Wat git is: een systeem om versies van je code bij te houden en samen te werken.
+- Het verschil tussen een lokale repository en een remote repository (bijvoorbeeld op GitHub).
+- De basiscommando's: git init, git clone, git status, git add, git commit, git push en git pull.
+- Dat je met git add kiest wat in je commit komt, en dat een commit een momentopname is met een duidelijke message.
+- Hoe je branches maakt en gebruikt (git branch, git checkout / git switch), zodat je aan een feature kunt werken zonder master te breken.
+- Hoe je branches samenvoegt met git merge.
+- Dat er een merge conflict kan ontstaan als twee mensen hetzelfde stuk van een bestand aanpassen, en dat je dat handmatig moet oplossen.
+- Samenwerken in een repository als collaborator.
+
+Wat ik nog graag zou willen weten:
+- Hoe je het beste omgaat met grotere merge conflicts.
+- Het verschil tussen merge en rebase, en wanneer je welke gebruikt.
+- Hoe pull requests en code reviews werken.
+- Hoe je een fout commit ongedaan maakt (git revert en git reset).
+- Wat git stash doet en wanneer het handig is.
+- Hoe je een .gitignore goed gebruikt.
